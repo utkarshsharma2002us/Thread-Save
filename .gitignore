@@ -1,0 +1,14 @@
+.venv/
+.venv_wsl/
+.env
+browser_profile/
+chrome_debug_profile/
+exports/
+*.log
+__pycache__/
+credentials.json
+token.json
+service_account.json
+service_account.json.json
+session_state.json
+*exports/

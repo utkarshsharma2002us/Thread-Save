@@ -1,0 +1,5 @@
+requests
+python-dotenv
+playwright
+google-api-python-client
+google-auth
